@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>页面未找到 — 谢梓康</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      (function () {
+        var prefix = '/xiezik-github-page';
+        var pathname = window.location.pathname || '';
+        if (pathname === prefix || pathname.indexOf(prefix + '/') === 0) {
+          var nextPath = pathname.slice(prefix.length) || '/';
+          window.location.replace('https://xiezik.github.io' + nextPath + window.location.search + window.location.hash);
+        }
+      })();
+    </script>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #f7faf9;
+        color: #16242b;
+        text-align: center;
+      }
+      a { color: #246354; text-decoration: none; font-weight: 500; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1 style="margin: 0 0 8px; font-size: 28px;">404</h1>
+      <p style="margin: 0 0 16px; color: #526168;">未找到该页面，如果你正在访问旧链接，系统将自动跳转。</p>
+      <a href="https://xiezik.github.io/">返回主页 · xiezik.github.io →</a>
+    </main>
+  </body>
+</html>

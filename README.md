@@ -48,4 +48,4 @@ MPhil student at HKUST(GZ), Fall 2025, advised by Renjing Xu. PhD entry in Fall 
 
 ## 联系
 
-[GitHub · @xiezik](https://github.com/xiezik) · [邮箱](mailto:zxie701@connect.hkust-gz.edu.cn) · [中文简历](https://xiezik.github.io/xiezik-github-page/resume/cv-zh.pdf)
+[GitHub · @xiezik](https://github.com/xiezik) · [邮箱](mailto:zxie701@connect.hkust-gz.edu.cn) · [中文简历](https://xiezik.github.io/resume/cv-zh.pdf)
